@@ -3,25 +3,76 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My MyPortfolio</title>
+    <title>My Portfolio</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
 
+    <style>
+        body {
+            padding-top: 56px;
+        }
 
+        .hero {
+            background-color: #343a40;
+            color: white;
+            padding: 100px 0;
+        }
+
+        .section-padding {
+            padding: 70px 0;
+        }
+
+        .card {
+            height: 100%;
+            border: 1px solid #dee2e6;
+        }
+
+        .card p {
+            margin-bottom: 0;
+            color: #6c757d;
+        }
+
+        .card-img-top {
+            height: 200px;
+            object-fit: cover;
+        }
+
+        footer {
+            background-color: #343a40;
+            color: white;
+        }
+
+        footer a {
+            text-decoration: none;
+            transition: opacity 0.2s;
+        }
+
+        footer a:hover {
+            opacity: 0.7;
+        }
+
+        .nav-link:hover {
+            color: #fff !important;
+        }
+
+        .card-row {
+            row-gap: 24px;
+        }
+    </style>
 </head>
 
 <body>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 
+    <!-- Navbar -->
     <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
         <div class="container">
-            <a class="navbar-brand" href="#">MyPortfolio</a>
+            <a class="navbar-brand fw-bold" href="#">MyPortfolio</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
+                <ul class="navbar-nav ms-auto gap-1">
                     <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
                     <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
                     <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
@@ -33,40 +84,45 @@
         </div>
     </nav>
 
+    <!-- Hero -->
     <section id="home" class="hero">
         <div class="container">
-            <div class="row align-items-center">
+            <div class="row align-items-center gy-4">
                 <div class="col-md-6 text-center text-md-start">
-                    <h1 class="display-4">Hi, I'm Kervy 👋</h1>
-                    <p class="lead">A Beginner Web Developer</p>
-                    <a href="#projects" class="btn btn-light btn-lg mt-3">View My Work</a>
+                    <h1 class="display-4 fw-bold mb-3">Hi, I'm Kervy 👋</h1>
+                    <p class="lead mb-4">A Beginner Web Developer</p>
+                    <a href="#projects" class="btn btn-light btn-lg">View My Work</a>
                 </div>
                 <div class="col-md-6 text-center">
-                    <img src="https://tr.rbxcdn.com/180DAY-d4a6d1564bf7c0e65447501bdb3cc584/420/420/FaceAccessory/Webp/noFilter.png" class="img-fluid border border-light rounded" style="max-width:350px;" alt="Profile">
+                    <img src="https://tr.rbxcdn.com/180DAY-d4a6d1564bf7c0e65447501bdb3cc584/420/420/FaceAccessory/Webp/noFilter.png"
+                        class="img-fluid border border-light rounded"
+                        style="max-width: 300px; width: 100%;"
+                        alt="Profile">
                 </div>
             </div>
         </div>
     </section>
 
+    <!-- Services -->
     <section id="services" class="section-padding">
         <div class="container">
-            <h2 class="text-center mb-5">My Services</h2>
-            <div class="row text-center">
+            <h2 class="text-center mb-4">My Services</h2>
+            <div class="row text-center card-row">
                 <div class="col-md-4">
                     <div class="card p-4">
-                        <h4>Web Design</h4>
+                        <h5 class="mb-2">Web Design</h5>
                         <p>Simple and clean website designs.</p>
                     </div>
                 </div>
                 <div class="col-md-4">
                     <div class="card p-4">
-                        <h4>Frontend Development</h4>
+                        <h5 class="mb-2">Frontend Development</h5>
                         <p>Responsive layouts using Bootstrap.</p>
                     </div>
                 </div>
                 <div class="col-md-4">
                     <div class="card p-4">
-                        <h4>Student Projects</h4>
+                        <h5 class="mb-2">Student Projects</h5>
                         <p>Beginner-friendly web projects.</p>
                     </div>
                 </div>
@@ -74,29 +130,29 @@
         </div>
     </section>
 
-    <!-- 🔹 Certifications Section -->
+    <!-- Certifications -->
     <section id="certifications" class="section-padding bg-light">
         <div class="container">
-            <h2 class="text-center mb-5">Certifications</h2>
-            <div class="row text-center">
+            <h2 class="text-center mb-4">Certifications</h2>
+            <div class="row text-center card-row">
                 <div class="col-md-4">
                     <div class="card p-4">
                         <i class="bi bi-award fs-1 text-primary mb-3"></i>
-                        <h5>Web Development Basics</h5>
+                        <h5 class="mb-2">Web Development Basics</h5>
                         <p>HTML, CSS, and Bootstrap fundamentals</p>
                     </div>
                 </div>
                 <div class="col-md-4">
                     <div class="card p-4">
                         <i class="bi bi-shield-lock fs-1 text-primary mb-3"></i>
-                        <h5>Introduction to Cybersecurity</h5>
+                        <h5 class="mb-2">Introduction to Cybersecurity</h5>
                         <p>Basic security concepts and threats</p>
                     </div>
                 </div>
                 <div class="col-md-4">
                     <div class="card p-4">
                         <i class="bi bi-patch-check fs-1 text-primary mb-3"></i>
-                        <h5>IT Fundamentals</h5>
+                        <h5 class="mb-2">IT Fundamentals</h5>
                         <p>Computer systems and networking basics</p>
                     </div>
                 </div>
@@ -104,17 +160,17 @@
         </div>
     </section>
 
-    <!-- 🔹 Education Section -->
+    <!-- Education -->
     <section id="education" class="section-padding">
         <div class="container">
-            <h2 class="text-center mb-5">Education</h2>
+            <h2 class="text-center mb-4">Education</h2>
             <div class="row justify-content-center">
                 <div class="col-md-8">
                     <div class="card p-4">
-                        <h4>Bachelor of Science in Information Technology</h4>
-                        <p class="mb-1"><strong>University / College Name</strong></p>
-                        <p class="text-muted">2023 – Present</p>
-                        <p>
+                        <h5 class="mb-1">Bachelor of Science in Information Technology</h5>
+                        <p class="mb-1 mt-2"><strong>University / College Name</strong></p>
+                        <p class="text-muted mb-3">2023 – Present</p>
+                        <p class="mb-0">
                             Focused on web development, programming fundamentals,
                             and information security concepts.
                         </p>
@@ -124,16 +180,17 @@
         </div>
     </section>
 
+    <!-- Projects -->
     <section id="projects" class="section-padding bg-light">
         <div class="container">
-            <h2 class="text-center mb-5">My Projects</h2>
-            <div class="row">
+            <h2 class="text-center mb-4">My Projects</h2>
+            <div class="row card-row">
                 <div class="col-md-4">
                     <div class="card">
-                        <img src="https://via.placeholder.com/400x250" class="card-img-top">
+                        <img src="https://via.placeholder.com/400x250" class="card-img-top" alt="Login System">
                         <div class="card-body">
-                            <h5>Login System</h5>
-                            <p>Simple login page.</p>
+                            <h5 class="card-title mb-1">Login System</h5>
+                            <p class="card-text">Simple login page.</p>
                         </div>
                     </div>
                 </div>
@@ -141,32 +198,41 @@
         </div>
     </section>
 
+    <!-- Contact -->
     <section id="contact" class="section-padding">
         <div class="container">
-            <h2 class="text-center mb-5">Contact Me</h2>
+            <h2 class="text-center mb-4">Contact Me</h2>
             <div class="row justify-content-center">
                 <div class="col-md-6">
                     <form>
-                        <input type="text" class="form-control mb-3" placeholder="Name">
-                        <input type="email" class="form-control mb-3" placeholder="Email">
-                        <textarea class="form-control mb-3" rows="4" placeholder="Message"></textarea>
-                        <button class="btn btn-primary w-100">Send</button>
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Name">
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control" placeholder="Email">
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control" rows="4" placeholder="Message"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Send</button>
                     </form>
                 </div>
             </div>
         </div>
     </section>
 
-    <footer class="text-center py-4">
-        <div class="container">
+    <!-- Footer -->
+    <footer class="py-4">
+        <div class="container text-center">
             <div class="mb-3">
                 <a href="#" class="text-white me-3 fs-4"><i class="bi bi-facebook"></i></a>
                 <a href="#" class="text-white me-3 fs-4"><i class="bi bi-github"></i></a>
                 <a href="#" class="text-white me-3 fs-4"><i class="bi bi-linkedin"></i></a>
                 <a href="#" class="text-white fs-4"><i class="bi bi-envelope-fill"></i></a>
             </div>
-            <p class="mb-0">© 2026 Your Name | All Rights Reserved</p>
+            <p class="mb-0 small">© 2026 Your Name | All Rights Reserved</p>
         </div>
     </footer>
+
 </body>
 </html>
